@@ -12,9 +12,7 @@
 name: CODE - Jarvis Gone Wrong
 
 on:
-  push:
-    paths:
-      - ".github/workflows/jarvis-code.yml"
+  workflow_dispatch:
 
 jobs:
   jarvis:
